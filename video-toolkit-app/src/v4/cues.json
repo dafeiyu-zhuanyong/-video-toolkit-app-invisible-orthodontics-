@@ -1,0 +1,1008 @@
+{
+ "ink": [
+  {
+   "t": 0.1,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg1 pop1 teeth",
+   "peak": 0.14,
+   "seg": 1
+  },
+  {
+   "t": 0.876,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg1 pop2 braces",
+   "peak": 0.14,
+   "seg": 1
+  },
+  {
+   "t": 2.804,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg1 pop3 aligner",
+   "peak": 0.0,
+   "seg": 1
+  },
+  {
+   "t": 4.685,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg1 question",
+   "peak": 0.01,
+   "seg": 1
+  },
+  {
+   "t": 6.357,
+   "file": "fs-879801.mp3",
+   "gain_db": -4.0,
+   "role": "seg1 title",
+   "peak": 0.33,
+   "seg": 1
+  },
+  {
+   "t": 9.614,
+   "file": "fs-449645.mp3",
+   "gain_db": -4.0,
+   "role": "seg2 scanner sweep",
+   "peak": 0.11,
+   "seg": 2
+  },
+  {
+   "t": 15.292,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 sim in",
+   "peak": 0.03,
+   "seg": 2
+  },
+  {
+   "t": 19.753,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 1",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 20.286,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 2",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 20.819,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 3",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 21.353,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 4",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 23.606,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 gap zoom",
+   "peak": 0.03,
+   "seg": 2
+  },
+  {
+   "t": 27.661,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg2 gentle force",
+   "peak": 0.14,
+   "seg": 2
+  },
+  {
+   "t": 34.617,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 arrival check",
+   "peak": 0.05,
+   "seg": 2
+  },
+  {
+   "t": 41.788,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 1",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 45.335,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 2",
+   "peak": 0.03,
+   "seg": 3
+  },
+  {
+   "t": 45.735,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 2",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 49.587,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 3",
+   "peak": 0.03,
+   "seg": 3
+  },
+  {
+   "t": 49.987,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 3",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 54.901,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 4",
+   "peak": 0.03,
+   "seg": 3
+  },
+  {
+   "t": 55.301,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 4",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 58.515,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 5",
+   "peak": 0.03,
+   "seg": 3
+  },
+  {
+   "t": 58.915,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 5",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 64.241,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg4 20-22h number",
+   "peak": 0.01,
+   "seg": 4
+  },
+  {
+   "t": 67.582,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon eat",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 68.074,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon brush",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 70.039,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon sleep",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 70.465,
+   "file": "fs-683031.mp3",
+   "gain_db": -2.0,
+   "role": "seg4 ache",
+   "peak": 0.18,
+   "seg": 4
+  },
+  {
+   "t": 76.854,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 attachment",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 83.733,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 1",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 87.358,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 2",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 89.895,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 3",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 92.613,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 4",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 99.137,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 5",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 102.762,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 6",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 113.453,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg6 panel suits",
+   "peak": 0.03,
+   "seg": 6
+  },
+  {
+   "t": 114.119,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 1",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 114.653,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 2",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 115.186,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 3",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 119.788,
+   "file": "fs-878248.mp3",
+   "gain_db": 0.0,
+   "role": "seg6 panel wait",
+   "peak": 0.03,
+   "seg": 6
+  },
+  {
+   "t": 120.454,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 1",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 120.988,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 2",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 121.521,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 3",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 131.733,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg7 1-2.5y number",
+   "peak": 0.01,
+   "seg": 7
+  },
+  {
+   "t": 140.468,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 141.609,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 145.223,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 147.506,
+   "file": "fs-470710.mp3",
+   "gain_db": 0.0,
+   "role": "seg7 no-quote stamp",
+   "peak": 0.56,
+   "seg": 7
+  },
+  {
+   "t": 152.075,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 153.613,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 155.15,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 166.134,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg8 retainer check",
+   "peak": 0.05,
+   "seg": 8
+  },
+  {
+   "t": 168.689,
+   "file": "fs-879801.mp3",
+   "gain_db": -4.0,
+   "role": "seg8 end card",
+   "peak": 0.33,
+   "seg": 8
+  }
+ ],
+ "paper": [
+  {
+   "t": 0.1,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg1 pop1 teeth",
+   "peak": 0.14,
+   "seg": 1
+  },
+  {
+   "t": 0.876,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg1 pop2 braces",
+   "peak": 0.14,
+   "seg": 1
+  },
+  {
+   "t": 2.804,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg1 pop3 aligner",
+   "peak": 0.0,
+   "seg": 1
+  },
+  {
+   "t": 4.685,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg1 question",
+   "peak": 0.01,
+   "seg": 1
+  },
+  {
+   "t": 6.357,
+   "file": "fs-879801.mp3",
+   "gain_db": -4.0,
+   "role": "seg1 title",
+   "peak": 0.33,
+   "seg": 1
+  },
+  {
+   "t": 9.614,
+   "file": "fs-449645.mp3",
+   "gain_db": -4.0,
+   "role": "seg2 scanner sweep",
+   "peak": 0.11,
+   "seg": 2
+  },
+  {
+   "t": 15.292,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 sim in",
+   "peak": 1.13,
+   "seg": 2
+  },
+  {
+   "t": 19.753,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 1",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 20.286,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 2",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 20.819,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 3",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 21.353,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg2 aligner step 4",
+   "peak": 0.0,
+   "seg": 2
+  },
+  {
+   "t": 23.606,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 gap zoom",
+   "peak": 0.03,
+   "seg": 2
+  },
+  {
+   "t": 27.661,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg2 gentle force",
+   "peak": 0.14,
+   "seg": 2
+  },
+  {
+   "t": 34.617,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg2 arrival check",
+   "peak": 0.05,
+   "seg": 2
+  },
+  {
+   "t": 41.788,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 1",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 45.335,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 2",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 45.335,
+   "file": "fs-704261.mp3",
+   "gain_db": -2.0,
+   "role": "seg3 stage change 2 snip",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 45.735,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 2",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 49.587,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 3",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 49.587,
+   "file": "fs-704261.mp3",
+   "gain_db": -2.0,
+   "role": "seg3 stage change 3 snip",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 49.987,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 3",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 54.901,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 4",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 54.901,
+   "file": "fs-704261.mp3",
+   "gain_db": -2.0,
+   "role": "seg3 stage change 4 snip",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 55.301,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 4",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 58.515,
+   "file": "fs-464302.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 stage change 5",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 58.515,
+   "file": "fs-704261.mp3",
+   "gain_db": -2.0,
+   "role": "seg3 stage change 5 snip",
+   "peak": 1.13,
+   "seg": 3
+  },
+  {
+   "t": 58.915,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg3 step circle 5",
+   "peak": 0.05,
+   "seg": 3
+  },
+  {
+   "t": 64.241,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg4 20-22h number",
+   "peak": 0.01,
+   "seg": 4
+  },
+  {
+   "t": 67.582,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon eat",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 68.074,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon brush",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 70.039,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 icon sleep",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 70.465,
+   "file": "fs-683031.mp3",
+   "gain_db": -2.0,
+   "role": "seg4 ache",
+   "peak": 0.18,
+   "seg": 4
+  },
+  {
+   "t": 76.854,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg4 attachment",
+   "peak": 0.0,
+   "seg": 4
+  },
+  {
+   "t": 83.733,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 1",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 87.358,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 2",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 89.895,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 3",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 92.613,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 4",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 99.137,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg5 item 5",
+   "peak": 0.0,
+   "seg": 5
+  },
+  {
+   "t": 102.762,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg5 item 6",
+   "peak": 0.14,
+   "seg": 5
+  },
+  {
+   "t": 113.453,
+   "file": "fs-470189.mp3",
+   "gain_db": 6.0,
+   "role": "seg6 panel suits",
+   "peak": 0.14,
+   "seg": 6
+  },
+  {
+   "t": 114.119,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 1",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 114.653,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 2",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 115.186,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 suit item 3",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 119.788,
+   "file": "fs-470189.mp3",
+   "gain_db": 6.0,
+   "role": "seg6 panel wait",
+   "peak": 0.14,
+   "seg": 6
+  },
+  {
+   "t": 120.454,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 1",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 120.988,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 2",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 121.521,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg6 wait item 3",
+   "peak": 0.0,
+   "seg": 6
+  },
+  {
+   "t": 131.733,
+   "file": "fs-876010.mp3",
+   "gain_db": -2.0,
+   "role": "seg7 1-2.5y number",
+   "peak": 0.01,
+   "seg": 7
+  },
+  {
+   "t": 140.468,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 141.609,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 145.223,
+   "file": "fs-878245.mp3",
+   "gain_db": 2.0,
+   "role": "seg7 fee chip",
+   "peak": 0.0,
+   "seg": 7
+  },
+  {
+   "t": 147.506,
+   "file": "fs-470710.mp3",
+   "gain_db": 0.0,
+   "role": "seg7 no-quote stamp",
+   "peak": 0.56,
+   "seg": 7
+  },
+  {
+   "t": 152.075,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 153.613,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 155.15,
+   "file": "fs-776443.mp3",
+   "gain_db": 10.0,
+   "role": "seg7 question line",
+   "peak": 0.14,
+   "seg": 7
+  },
+  {
+   "t": 166.134,
+   "file": "fs-669918.mp3",
+   "gain_db": 0.0,
+   "role": "seg8 retainer check",
+   "peak": 0.05,
+   "seg": 8
+  },
+  {
+   "t": 168.689,
+   "file": "fs-879801.mp3",
+   "gain_db": -4.0,
+   "role": "seg8 end card",
+   "peak": 0.33,
+   "seg": 8
+  }
+ ],
+ "peaks": {
+  "fs-669918.mp3": 0.05,
+  "fs-776443.mp3": 0.14,
+  "fs-878245.mp3": 0.0,
+  "fs-449645.mp3": 0.11,
+  "fs-878248.mp3": 0.03,
+  "fs-876010.mp3": 0.01,
+  "fs-879801.mp3": 0.33,
+  "fs-470189.mp3": 0.14,
+  "fs-648387.mp3": 0.33,
+  "fs-470710.mp3": 0.56,
+  "fs-683031.mp3": 0.18,
+  "fs-704261.mp3": 0.02,
+  "fs-531437.mp3": 15.56,
+  "fs-464302.mp3": 1.13
+ },
+ "segments": [
+  {
+   "id": "Seg1",
+   "audio": "seg1-hook.mp3",
+   "start": 0,
+   "dur": 258
+  },
+  {
+   "id": "Seg2",
+   "audio": "seg2-principle.mp3",
+   "start": 258,
+   "dur": 949
+  },
+  {
+   "id": "Seg3",
+   "audio": "seg3-process.mp3",
+   "start": 1207,
+   "dur": 676
+  },
+  {
+   "id": "Seg4",
+   "audio": "seg4-daily.mp3",
+   "start": 1883,
+   "dur": 629
+  },
+  {
+   "id": "Seg5",
+   "audio": "seg5-pros-cons.mp3",
+   "start": 2512,
+   "dur": 859
+  },
+  {
+   "id": "Seg6",
+   "audio": "seg6-who.mp3",
+   "start": 3371,
+   "dur": 581
+  },
+  {
+   "id": "Seg7",
+   "audio": "seg7-cost.mp3",
+   "start": 3952,
+   "dur": 757
+  },
+  {
+   "id": "Seg8",
+   "audio": "seg8-closing.mp3",
+   "start": 4709,
+   "dur": 474
+  }
+ ],
+ "sentence_starts": [
+  [
+   0.0,
+   84.1304347826087,
+   190.69565217391303
+  ],
+  [
+   0.0,
+   30.416666666666668,
+   200.75,
+   450.1666666666667,
+   571.8333333333334,
+   766.5
+  ],
+  [
+   0.0,
+   44.64150943396226,
+   153.0566037735849,
+   280.60377358490564,
+   440.0377358490566,
+   548.4528301886793
+  ],
+  [
+   0.0,
+   44.2265625,
+   132.6796875,
+   230.9609375,
+   422.609375
+  ],
+  [
+   0.0,
+   108.73417721518987,
+   184.84810126582278,
+   266.3987341772152,
+   462.12025316455697,
+   570.8544303797469
+  ],
+  [
+   0.0,
+   32.57943925233645,
+   222.62616822429908,
+   445.25233644859816
+  ],
+  [
+   0.0,
+   163.04615384615386,
+   262.03846153846155,
+   547.3692307692307
+  ],
+  [
+   0.0,
+   117.2258064516129,
+   265.03225806451616,
+   351.6774193548387
+  ]
+ ]
+}
